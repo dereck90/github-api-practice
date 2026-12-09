@@ -1,10 +1,9 @@
-Small Project that grabs information from GitHub (https://api.github.com/users/dereck90)
+# GitHub API Practice
 
+A small Python project that grabs information about a GitHub user from the GitHub API (https://api.github.com/users/dereck90).
 
+## How to run
 
-To execute program open the terminal and use uv run getApi.py
+Open a terminal in the project folder and run `uv run getApi.py`.
 
-
-
-If uv is not installed you can install it via pip by running pip install uv.
-
+If uv is not installed, you can install it with pip by running `pip install uv`.
